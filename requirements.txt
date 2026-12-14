@@ -1,0 +1,9 @@
+polars>1.0
+peft
+transformers
+torch
+numpy
+scikit-learn
+pyarrow
+datasets
+bitsandbytes

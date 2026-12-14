@@ -1,0 +1,37 @@
+2:
+  nils: [1]
+  spfs: linspace
+  dropouts: [0.1]
+  activations: True
+  act_funcs: relu
+  n_epochs: 100
+  learning_rate: 1e-3
+  oversample: True
+3:
+  nils: [6]
+  spfs: linspace
+  dropouts: [0.15]
+  activations: True
+  act_funcs: relu
+  n_epochs: 50
+  learning_rate: 1e-3
+  oversample: True
+4:
+  nils: [6]
+  spfs: linspace
+  dropouts: [0.05]
+  activations: True
+  act_funcs: relu
+  n_epochs: 30
+  learning_rate: 1e-3
+  oversample: False
+
+5:
+  nils: [8]
+  spfs: linspace
+  dropouts: [0.3]
+  activations: True
+  act_funcs: relu
+  n_epochs: 10
+  learning_rate: 1e-3
+  oversample: False
